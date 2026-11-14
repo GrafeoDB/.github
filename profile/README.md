@@ -57,7 +57,6 @@ for row in db.execute("""
 |---------|-------------|---------|
 | [**anywidget-graph**](https://github.com/GrafeoDB/anywidget-graph) | Interactive graph visualization for notebooks (Marimo, Jupyter, VS Code, Colab) | `uv add anywidget-graph` |
 | [**anywidget-vector**](https://github.com/GrafeoDB/anywidget-vector) | 3D vector/embedding visualization with 6D encoding | `uv add anywidget-vector` |
-| [**anywidget-archimate**](https://github.com/StevenBtw/anywidget-archimate) | Interactive ArchiMate model viewer for notebooks | `uv add anywidget-archimate` |
 
 ### AI & Integrations
 
