@@ -60,8 +60,6 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 ## Ecosystem
 
 <!-- org-repos:start (generated in StevenBtw/StevenBtw by: uv run python -m visuals.org) -->
-### [Grafeo](https://grafeo.dev)
-
 <p>
 <a href="https://github.com/GrafeoDB/grafeo">
 <picture>
@@ -127,11 +125,6 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
   <img alt="gwp: A gRPC wire protocol for GQL (ISO/IEC 39075), with clients in 5 languages." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-light.svg" width="100%">
 </picture>
 </a>
-</p>
-
-### [Grafeo AI](https://grafeo.ai)
-
-<p>
 <a href="https://github.com/GrafeoDB/grafeo-memory">
 <picture>
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-memory-narrow-dark.svg">
@@ -164,11 +157,14 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
   <img alt="grafeo-llamaindex: A LlamaIndex property graph store backed by Grafeo, in one file." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-llamaindex-light.svg" width="100%">
 </picture>
 </a>
-</p>
-
-### anywidgets
-
-<p>
+<a href="https://github.com/GrafeoDB/kosmeo">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-dark.svg">
+  <img alt="kosmeo: Graph layout for node-link views, in Rust, WebAssembly and Python." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-light.svg" width="100%">
+</picture>
+</a>
 <a href="https://github.com/GrafeoDB/anywidget-graph">
 <picture>
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-graph-narrow-dark.svg">
@@ -186,23 +182,13 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 </picture>
 </a>
 </p>
-
-### [Kosmeo](https://kosmeo.dev)
-
-<p>
-<a href="https://github.com/GrafeoDB/kosmeo">
-<picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-dark.svg">
-  <img alt="kosmeo: Graph layout for node-link views, in Rust, WebAssembly and Python." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-light.svg" width="100%">
-</picture>
-</a>
-</p>
 <!-- org-repos:end -->
 
-### In the browser
+### Websites
 
+- **[grafeo.dev](https://grafeo.dev)**: the Grafeo website, with the [documentation](https://docs.grafeo.dev).
+- **[grafeo.ai](https://grafeo.ai)**: Grafeo AI, memory for AI agents, an MCP server and LangChain and LlamaIndex integrations.
+- **[kosmeo.dev](https://kosmeo.dev)**: Kosmeo, graph layout for node-link views, with its documentation.
 - **[Playground](https://grafeo.dev/playground/)**: query in 6 languages, see the graph and explore the schema, all client-side through WebAssembly.
 - **[Learn](https://grafeo.dev/playground/learn)**: a 7-step tour of queries, query plans, vectors and 3D.
 - **[IDE](https://ide.grafeo.dev)**: a graph database IDE in the browser, with query tabs, transactions, vector search and 3D, and no server.
