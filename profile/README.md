@@ -59,61 +59,147 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 
 ## Ecosystem
 
-<a href="https://grafeo.dev">
+<!-- org-repos:start (generated in StevenBtw/StevenBtw by: uv run python -m visuals.org) -->
+### [Grafeo](https://grafeo.dev)
+
+<p>
+<a href="https://github.com/GrafeoDB/grafeo">
 <picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-dark.svg">
-  <img alt="Grafeo: A graph &amp; vector database in Rust, built for speed and low memory use." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-light.svg" width="100%">
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-dark.svg">
+  <img alt="grafeo: The embeddable graph database, written in Rust." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-light.svg" width="100%">
 </picture>
 </a>
-<p>
-<a href="https://github.com/GrafeoDB/grafeo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-dark.svg"><img alt="grafeo" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/grafeo-web"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-web-dark.svg"><img alt="grafeo-web" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-web-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/grafeo-server"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-server-dark.svg"><img alt="grafeo-server" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-server-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/grafeo-cuda"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-cuda-dark.svg"><img alt="grafeo-cuda" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-cuda-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/graph-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-graph-ui-dark.svg"><img alt="graph-ui" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-graph-ui-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/graph-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-graph-bench-dark.svg"><img alt="graph-bench" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-graph-bench-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/boltr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-boltr-dark.svg"><img alt="boltr" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-boltr-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/gql-wire-protocol"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-gwp-dark.svg"><img alt="gwp" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-gwp-light.svg"></picture></a>
-</p>
-<a href="https://grafeo.ai">
+<a href="https://github.com/GrafeoDB/grafeo-web">
 <picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-dark.svg">
-  <img alt="Grafeo AI: Memory for AI agents, an MCP server and LangChain and LlamaIndex integrations." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-light.svg" width="100%">
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-web-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-web-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-web-dark.svg">
+  <img alt="grafeo-web: Grafeo in the browser through WebAssembly, with IndexedDB persistence. No backend." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-web-light.svg" width="100%">
 </picture>
 </a>
-<p>
-<a href="https://github.com/GrafeoDB/grafeo-memory"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-memory-dark.svg"><img alt="grafeo-memory" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-memory-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/grafeo-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-mcp-dark.svg"><img alt="grafeo-mcp" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-mcp-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/grafeo-langchain"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-langchain-dark.svg"><img alt="grafeo-langchain" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-langchain-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/grafeo-llamaindex"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-llamaindex-dark.svg"><img alt="grafeo-llamaindex" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-llamaindex-light.svg"></picture></a>
+<a href="https://github.com/GrafeoDB/grafeo-server">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-server-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-server-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-server-dark.svg">
+  <img alt="grafeo-server: Grafeo as a server: REST, GQL Wire Protocol and Bolt in one Rust binary." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-server-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/grafeo-cuda">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-cuda-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-cuda-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-cuda-dark.svg">
+  <img alt="grafeo-cuda: Graph algorithms on the GPU: triangle counting, BFS, PageRank and k-truss." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-cuda-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/graph-ui">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-dark.svg">
+  <img alt="graph-ui: React parts for the Grafeo apps: workbench, query editor, graph view in 2D and 3D." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/graph-bench">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-bench-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-bench-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-bench-dark.svg">
+  <img alt="graph-bench: Embedded graph databases head to head; every answer is checked before it is timed." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-bench-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/boltr">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-boltr-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-boltr-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-boltr-dark.svg">
+  <img alt="boltr: The Bolt v5 wire protocol in pure Rust, so Neo4j drivers can connect." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-boltr-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/gql-wire-protocol">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-dark.svg">
+  <img alt="gwp: A gRPC wire protocol for GQL (ISO/IEC 39075), with clients in 5 languages." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-light.svg" width="100%">
+</picture>
+</a>
 </p>
 
-<picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-dark.svg">
-  <img alt="anywidgets: Graph and 3D vector viewers for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-light.svg" width="100%">
-</picture>
-<p>
-<a href="https://github.com/GrafeoDB/anywidget-graph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-graph-dark.svg"><img alt="anywidget-graph" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-graph-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/anywidget-vector"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-vector-dark.svg"><img alt="anywidget-vector" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-vector-light.svg"></picture></a>
-</p>
+### [Grafeo AI](https://grafeo.ai)
 
-<a href="https://kosmeo.dev">
+<p>
+<a href="https://github.com/GrafeoDB/grafeo-memory">
 <picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-dark.svg">
-  <img alt="Kosmeo: Graph layout for node-link views, in Rust, WebAssembly and Python." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-light.svg" width="100%">
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-memory-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-memory-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-memory-dark.svg">
+  <img alt="grafeo-memory: Memory for agents, in one file: a graph with vectors and history, with any LLM." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-memory-light.svg" width="100%">
 </picture>
 </a>
-<p>
-<a href="https://github.com/GrafeoDB/kosmeo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-kosmeo-dark.svg"><img alt="kosmeo" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-kosmeo-light.svg"></picture></a>
+<a href="https://github.com/GrafeoDB/grafeo-mcp">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-mcp-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-mcp-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-mcp-dark.svg">
+  <img alt="grafeo-mcp: An MCP server that gives agents a Grafeo database: queries, search and graph algorithms." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-mcp-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/grafeo-langchain">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-langchain-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-langchain-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-langchain-dark.svg">
+  <img alt="grafeo-langchain: LangChain graph and vector stores backed by Grafeo, in one file." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-langchain-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/grafeo-llamaindex">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-llamaindex-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-llamaindex-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-llamaindex-dark.svg">
+  <img alt="grafeo-llamaindex: A LlamaIndex property graph store backed by Grafeo, in one file." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-llamaindex-light.svg" width="100%">
+</picture>
+</a>
 </p>
+
+### anywidgets
+
+<p>
+<a href="https://github.com/GrafeoDB/anywidget-graph">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-graph-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-graph-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-graph-dark.svg">
+  <img alt="anywidget-graph: Interactive graph visualization for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-graph-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/anywidget-vector">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-vector-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-vector-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-vector-dark.svg">
+  <img alt="anywidget-vector: Interactive 3D vector visualization for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-anywidget-vector-light.svg" width="100%">
+</picture>
+</a>
+</p>
+
+### [Kosmeo](https://kosmeo.dev)
+
+<p>
+<a href="https://github.com/GrafeoDB/kosmeo">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-dark.svg">
+  <img alt="kosmeo: Graph layout for node-link views, in Rust, WebAssembly and Python." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-light.svg" width="100%">
+</picture>
+</a>
+</p>
+<!-- org-repos:end -->
 
 ### In the browser
 
