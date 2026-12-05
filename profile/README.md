@@ -77,9 +77,6 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 <a href="https://github.com/GrafeoDB/boltr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-boltr-dark.svg"><img alt="boltr" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-boltr-light.svg"></picture></a>
 <a href="https://github.com/GrafeoDB/gql-wire-protocol"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-gwp-dark.svg"><img alt="gwp" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-gwp-light.svg"></picture></a>
 </p>
-
-The React parts the Grafeo apps share (graph view, query editor, results and inspector) are on npm as [@grafeo-db/ui](https://www.npmjs.com/package/@grafeo-db/ui).
-
 <a href="https://grafeo.ai">
 <picture>
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-narrow-dark.svg">
