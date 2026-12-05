@@ -92,6 +92,17 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 <a href="https://github.com/GrafeoDB/grafeo-llamaindex"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-llamaindex-dark.svg"><img alt="grafeo-llamaindex" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-grafeo-llamaindex-light.svg"></picture></a>
 </p>
 
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-dark.svg">
+  <img alt="anywidgets: Graph and 3D vector viewers for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-light.svg" width="100%">
+</picture>
+<p>
+<a href="https://github.com/GrafeoDB/anywidget-graph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-graph-dark.svg"><img alt="anywidget-graph" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-graph-light.svg"></picture></a>
+<a href="https://github.com/GrafeoDB/anywidget-vector"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-vector-dark.svg"><img alt="anywidget-vector" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-vector-light.svg"></picture></a>
+</p>
+
 <a href="https://kosmeo.dev">
 <picture>
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-dark.svg">
@@ -102,17 +113,6 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 </a>
 <p>
 <a href="https://github.com/GrafeoDB/kosmeo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-kosmeo-dark.svg"><img alt="kosmeo" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-kosmeo-light.svg"></picture></a>
-</p>
-
-<picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-dark.svg">
-  <img alt="anywidgets: Graph and 3D vector viewers for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-light.svg" width="100%">
-</picture>
-<p>
-<a href="https://github.com/GrafeoDB/anywidget-graph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-graph-dark.svg"><img alt="anywidget-graph" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-graph-light.svg"></picture></a>
-<a href="https://github.com/GrafeoDB/anywidget-vector"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-vector-dark.svg"><img alt="anywidget-vector" src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/repo-anywidget-vector-light.svg"></picture></a>
 </p>
 
 ### In the browser
