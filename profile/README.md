@@ -93,12 +93,12 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
   <img alt="grafeo-cuda: Graph algorithms on the GPU: triangle counting, BFS, PageRank and k-truss." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-cuda-light.svg" width="100%">
 </picture>
 </a>
-<a href="https://github.com/GrafeoDB/graph-ui">
+<a href="https://github.com/GrafeoDB/grafeo-ui">
 <picture>
-  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-narrow-dark.svg">
-  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-dark.svg">
-  <img alt="graph-ui: React parts for the Grafeo apps: workbench, query editor, graph view in 2D and 3D." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-graph-ui-light.svg" width="100%">
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-ui-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-ui-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-ui-dark.svg">
+  <img alt="grafeo-ui: React parts for the Grafeo apps: workbench, query editor, graph view in 2D and 3D." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-grafeo-ui-light.svg" width="100%">
 </picture>
 </a>
 <a href="https://github.com/GrafeoDB/graph-bench">
@@ -163,6 +163,14 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
   <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-dark.svg">
   <img alt="kosmeo: Graph layout for node-link views, in Rust, WebAssembly and Python." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-light.svg" width="100%">
+</picture>
+</a>
+<a href="https://github.com/GrafeoDB/kosmeo/tree/main/view">
+<picture>
+  <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-view-narrow-dark.svg">
+  <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-view-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-view-dark.svg">
+  <img alt="kosmeo-view: React views for kosmeo's layouts: the 2D and 3D graph views, legend and controls." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-view-light.svg" width="100%">
 </picture>
 </a>
 <a href="https://github.com/GrafeoDB/anywidget-graph">
