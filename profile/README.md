@@ -196,7 +196,7 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 
 - **[grafeo.dev](https://grafeo.dev)**: the Grafeo website, with the [documentation](https://docs.grafeo.dev).
 - **[grafeo.ai](https://grafeo.ai)**: Grafeo AI, memory for AI agents, an MCP server and LangChain and LlamaIndex integrations.
-- **[kosmeo.dev](https://kosmeo.dev)**: Kosmeo, graph layout for node-link views, with its documentation.
+- **[kosmeo.dev](https://kosmeo.dev)**: kosmeo, graph layout for node-link views, with its documentation.
 - **[Playground](https://grafeo.dev/playground/)**: query in 6 languages, see the graph and explore the schema, all client-side through WebAssembly.
 - **[Learn](https://grafeo.dev/playground/learn)**: a 7-step tour of queries, query plans, vectors and 3D.
 - **[IDE](https://ide.grafeo.dev)**: a graph database IDE in the browser, with query tabs, transactions, vector search and 3D, and no server.
