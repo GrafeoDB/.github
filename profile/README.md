@@ -162,7 +162,7 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-dark.svg">
   <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-dark.svg">
-  <img alt="kosmeo: Graph layout for node-link views, in Rust, WebAssembly and Python." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-light.svg" width="100%">
+  <img alt="kosmeo: Graph layout and views, in Rust, WebAssembly, Python and React." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-kosmeo-light.svg" width="100%">
 </picture>
 </a>
 <a href="https://github.com/GrafeoDB/kosmeo/tree/main/view">
