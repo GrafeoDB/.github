@@ -2,7 +2,7 @@
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/header-narrow-dark.svg">
   <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/header-dark.svg">
-  <img alt="GrafeoDB: The embeddable graph database, and everything built around it." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/header-light.svg" width="100%">
+  <img alt="Grafeo ecosystem: The embeddable graph database, and everything built around it." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/header-light.svg" width="100%">
 </picture>
 
 **Embeddable graph database built in pure Rust.** Dual data models (LPG + RDF), six query languages, HNSW vector search, MVCC transactions. Among the fastest embedded graph databases in our [graph-bench](https://github.com/GrafeoDB/graph-bench) suite (which includes workloads inspired by the [LDBC Social Network Benchmark](https://ldbcouncil.org/benchmarks/snb/)), with a low memory footprint. Now in beta.
@@ -117,7 +117,7 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
   <img alt="boltr: The Bolt v5 wire protocol in pure Rust, so Neo4j drivers can connect." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-boltr-light.svg" width="100%">
 </picture>
 </a>
-<a href="https://github.com/GrafeoDB/gql-wire-protocol">
+<a href="https://github.com/GrafeoDB/gwp">
 <picture>
   <source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-narrow-dark.svg">
   <source media="(max-width: 556px), (min-width: 768px) and (max-width: 844px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/row-gwp-narrow-light.svg">
