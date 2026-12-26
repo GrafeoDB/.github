@@ -7,15 +7,6 @@
 
 **Embeddable graph database built in pure Rust.** Dual data models (LPG + RDF), six query languages, HNSW vector search, MVCC transactions. Among the fastest embedded graph databases in our [graph-bench](https://github.com/GrafeoDB/graph-bench) suite (which includes workloads inspired by the [LDBC Social Network Benchmark](https://ldbcouncil.org/benchmarks/snb/)), with a low memory footprint. Now in beta.
 
-<a href="https://grafeo.dev/playground/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/playground-dark.png">
-  <img alt="The Grafeo Playground: Pied Piper's people and companies, drawn next to the GQL query that returns them" src="../assets/playground-light.png">
-</picture>
-</a>
-
-<sup>Try it live in the <a href="https://grafeo.dev/playground/">Playground</a>, learn the basics at <a href="https://grafeo.dev/playground/learn">Learn</a>, or work in the <a href="https://ide.grafeo.dev">IDE</a>.</sup>
-
 ## Why Grafeo?
 
 - **6 query languages**: GQL (ISO), Cypher, Gremlin, GraphQL, SPARQL, SQL/PGQ. Use what you know or want to learn.
@@ -208,6 +199,15 @@ The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper
 - **[Playground](https://grafeo.dev/playground/)**: query in 6 languages, see the graph and explore the schema, all client-side through WebAssembly.
 - **[Learn](https://grafeo.dev/playground/learn)**: a 7-step tour of queries, query plans, vectors and 3D.
 - **[IDE](https://ide.grafeo.dev)**: a graph database IDE in the browser, with query tabs, transactions, vector search and 3D, and no server.
+
+<a href="https://grafeo.dev/playground/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/playground-dark.png">
+  <img alt="The Grafeo Playground: Pied Piper's people and companies, drawn next to the GQL query that returns them" src="../assets/playground-light.png">
+</picture>
+</a>
+
+<sup>Try it live in the <a href="https://grafeo.dev/playground/">Playground</a>, learn the basics at <a href="https://grafeo.dev/playground/learn">Learn</a>, or work in the <a href="https://ide.grafeo.dev">IDE</a>.</sup>
 
 ## Links
 
