@@ -48,7 +48,7 @@ for row in db.execute("""
 
 The [Playground](https://grafeo.dev/playground/) opens with the whole Pied Piper story: people, companies, products and events from 2014 on, in every query language.
 
-## The full ecosystem
+## The Ecosystem
 <!-- org-repos:start (generated in StevenBtw/StevenBtw by: uv run python -m visuals.org) -->
 <p><a href="https://grafeo.dev"><picture
 ><source media="(max-width: 556px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 844px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/banner-grafeo-narrow-dark.svg"
