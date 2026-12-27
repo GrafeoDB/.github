@@ -34,13 +34,13 @@ Grafeo is an **embeddable graph database in pure Rust**. It stores property grap
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-dark.svg"
 ><img alt="Grafeo AI: Memory for AI agents, with MCP, LangChain and LlamaIndex." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-light.svg"
 ></picture></a
-><a href="#repositories"><picture
+><a href="#user-content-repositories"><picture
 ><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-dark.svg"
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-light.svg"
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-dark.svg"
 ><img alt="anywidgets: Graph, 3D vector and ArchiMate viewers for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-light.svg"
 ></picture></a
-><a href="#repositories"><picture
+><a href="#user-content-repositories"><picture
 ><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-narrow-dark.svg"
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-narrow-light.svg"
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-dark.svg"
