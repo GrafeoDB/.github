@@ -7,7 +7,7 @@
 ></picture></p>
 <!-- org-header:end -->
 
-Grafeo is an **embeddable graph database in pure Rust**. It stores property graphs and RDF, searches vectors, and speaks GQL, Cypher, Gremlin, GraphQL, SPARQL and SQL/PGQ. It is among the fastest embedded graph databases in [graph-bench](https://github.com/GrafeoDB/graph-bench), with a low memory footprint. Around it grow graph layout, memory for AI agents and notebook viewers. Now in beta.
+Grafeo is an **embeddable graph database in pure Rust**. It stores property graphs and RDF, searches vectors, and speaks GQL, Cypher, Gremlin, GraphQL, SPARQL and SQL/PGQ. It is among the fastest embedded graph databases in [graph-bench](https://github.com/GrafeoDB/graph-bench), with a low memory footprint. Around it grow memory for AI agents, graph layout and notebook viewers. Now in beta.
 
 <!-- org-projects:start (generated in StevenBtw/StevenBtw by: uv run python -m visuals.org) -->
 <p><a href="https://grafeo.dev"><picture
@@ -15,12 +15,6 @@ Grafeo is an **embeddable graph database in pure Rust**. It stores property grap
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-narrow-light.svg"
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-dark.svg"
 ><img alt="Grafeo: A graph &amp; vector database in Rust, built for speed and low memory use." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-light.svg"
-></picture></a
-><a href="https://kosmeo.dev"><picture
-><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-dark.svg"
-><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-light.svg"
-><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-dark.svg"
-><img alt="kosmeo: Graph layout in 2D and 3D, in Rust, WebAssembly, Python and React." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-light.svg"
 ></picture></a
 ><a href="https://github.com/GrafeoDB/noeo"><picture
 ><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-noeo-narrow-dark.svg"
@@ -34,17 +28,23 @@ Grafeo is an **embeddable graph database in pure Rust**. It stores property grap
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-dark.svg"
 ><img alt="Grafeo AI: Memory for AI agents, with MCP, LangChain and LlamaIndex." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-grafeo-ai-light.svg"
 ></picture></a
-><a href="#user-content-repositories"><picture
-><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-dark.svg"
-><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-light.svg"
-><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-dark.svg"
-><img alt="anywidgets: Interactive graph and 3D vector viewers for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-light.svg"
+><a href="https://kosmeo.dev"><picture
+><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-dark.svg"
+><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-narrow-light.svg"
+><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-dark.svg"
+><img alt="kosmeo: Graph layout in 2D and 3D, in Rust, WebAssembly, Python and React." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-kosmeo-light.svg"
 ></picture></a
 ><a href="#user-content-repositories"><picture
 ><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-narrow-dark.svg"
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-narrow-light.svg"
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-dark.svg"
 ><img alt="Tools and protocols: React parts, a benchmark and two wire protocols around the database." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-tools-light.svg"
+></picture></a
+><a href="#user-content-repositories"><picture
+><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-dark.svg"
+><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-narrow-light.svg"
+><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-dark.svg"
+><img alt="anywidgets: Interactive graph and 3D vector viewers for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/project-anywidgets-light.svg"
 ></picture></a
 ></p>
 <!-- org-projects:end -->
@@ -119,17 +119,17 @@ for row in db.execute("MATCH (p:Person)-[:FOUNDED]->(c) RETURN p.name, c.name"):
 ><img alt="grafeo-cuda: Graph algorithms on the GPU: triangle counting, BFS, PageRank and k-truss." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-grafeo-cuda-light.svg"
 ></picture></a
 ></p>
-<p><a href="https://github.com/GrafeoDB/kosmeo"><picture
-><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-narrow-dark.svg"
-><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-narrow-light.svg"
-><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-dark.svg"
-><img alt="kosmeo: Graph layout and views, in Rust, WebAssembly, Python and React." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-light.svg"
-></picture></a
-><a href="https://github.com/GrafeoDB/noeo"><picture
+<p><a href="https://github.com/GrafeoDB/noeo"><picture
 ><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-noeo-narrow-dark.svg"
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-noeo-narrow-light.svg"
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-noeo-dark.svg"
 ><img alt="noeo: A local second brain, in private development at the moment." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-noeo-light.svg"
+></picture></a
+><a href="https://github.com/GrafeoDB/kosmeo"><picture
+><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-narrow-dark.svg"
+><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-narrow-light.svg"
+><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-dark.svg"
+><img alt="kosmeo: Graph layout and views, in Rust, WebAssembly, Python and React." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-kosmeo-light.svg"
 ></picture></a
 ></p>
 <p><a href="https://github.com/GrafeoDB/grafeo-memory"><picture
@@ -157,19 +157,6 @@ for row in db.execute("MATCH (p:Person)-[:FOUNDED]->(c) RETURN p.name, c.name"):
 ><img alt="grafeo-llamaindex: A LlamaIndex property graph store backed by Grafeo, in one file." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-grafeo-llamaindex-light.svg"
 ></picture></a
 ></p>
-<p><a href="https://github.com/GrafeoDB/anywidget-graph"><picture
-><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-narrow-dark.svg"
-><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-narrow-light.svg"
-><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-dark.svg"
-><img alt="anywidget-graph: Interactive graph visualization for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-light.svg"
-></picture></a
-><a href="https://github.com/GrafeoDB/anywidget-vector"><picture
-><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-narrow-dark.svg"
-><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-narrow-light.svg"
-><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-dark.svg"
-><img alt="anywidget-vector: Interactive 3D vector visualization for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-light.svg"
-></picture></a
-></p>
 <p><a href="https://github.com/GrafeoDB/grafeo-ui"><picture
 ><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-grafeo-ui-narrow-dark.svg"
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-grafeo-ui-narrow-light.svg"
@@ -193,6 +180,19 @@ for row in db.execute("MATCH (p:Person)-[:FOUNDED]->(c) RETURN p.name, c.name"):
 ><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-gwp-narrow-light.svg"
 ><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-gwp-dark.svg"
 ><img alt="gwp: A gRPC wire protocol for GQL (ISO/IEC 39075), with clients in 5 languages." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-gwp-light.svg"
+></picture></a
+></p>
+<p><a href="https://github.com/GrafeoDB/anywidget-graph"><picture
+><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-narrow-dark.svg"
+><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-narrow-light.svg"
+><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-dark.svg"
+><img alt="anywidget-graph: Interactive graph visualization for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-graph-light.svg"
+></picture></a
+><a href="https://github.com/GrafeoDB/anywidget-vector"><picture
+><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-narrow-dark.svg"
+><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-narrow-light.svg"
+><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-dark.svg"
+><img alt="anywidget-vector: Interactive 3D vector visualization for Python notebooks." src="https://raw.githubusercontent.com/GrafeoDB/.github/main/.github/readme/card-anywidget-vector-light.svg"
 ></picture></a
 ></p>
 <!-- org-repos:end -->
